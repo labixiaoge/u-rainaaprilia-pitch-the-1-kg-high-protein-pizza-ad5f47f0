@@ -1,0 +1,7 @@
+# Build artifacts and competition kit — not part of the submitted entry.
+kit/
+kit.tar.gz
+requirements.json
+PROMPT.md
+STATUS.md
+__pycache__/
